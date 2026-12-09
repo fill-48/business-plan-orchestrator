@@ -76,6 +76,11 @@ Puoi anche eseguire i test del repository:
 bash tests/run-tests.sh --smoke
 ```
 
+Per i primi passi dopo l'installazione c'è la **guida illustrata**
+[Come utilizzare Claude Code per realizzare il tuo business
+plan](https://claude.ai/artifact/RRyeEXt74EKqWRpfX5oxqd): i 14 stage su una
+mappa cliccabile, i comandi e una raccolta di prompt pronti da copiare.
+
 ## Aggiornamento
 
 ```bash
