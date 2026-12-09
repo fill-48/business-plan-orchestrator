@@ -14,6 +14,11 @@ finanziario calcolato, non scritto a mano.
 > progetto è giovane: leggi [Limiti](#limiti-e-responsabilità) prima di
 > usarlo per decisioni reali.
 
+**Guida illustrata:** [Come utilizzare Claude Code per realizzare il tuo
+business plan](https://claude.ai/artifact/RRyeEXt74EKqWRpfX5oxqd): i 14
+stage su una mappa cliccabile, l'architettura dell'agente, i comandi e una
+raccolta di prompt pronti da copiare.
+
 ## A chi serve
 
 - founder e team in fase pre-seed/seed che devono strutturare un'idea e
